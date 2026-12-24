@@ -35,7 +35,7 @@ sandbox.
 
 ```bash
 cd contract
-cargo test        # Run 48 contract tests
+cargo test        # Run 138 contract tests
 cargo build --target wasm32v1-none --release
 ```
 
@@ -64,7 +64,7 @@ npm test          # Run keeper tests
 ```bash
 cd frontend
 npm install
-npm run dev       # Starts on port 3001
+npm run dev       # Starts on port 3000
 npm run build     # Production build
 ```
 
