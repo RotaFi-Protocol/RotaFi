@@ -57,9 +57,9 @@ of the frontend.
 ## Project Structure
 
 ```
-contract/     Soroban smart contracts (Rust)    — 5 crates, 84 unit tests
-backend/      REST API (Express + TypeScript)    — validation, rate limiting, 23 unit + 9 integration tests
-keeper/       Background bot (Node.js)           — round advancement, slashing, 15 tests
+contract/     Soroban smart contracts (Rust)    — 5 crates, 138 unit tests
+backend/      REST API (Express + TypeScript)    — validation, rate limiting, 41 unit + 9 integration tests
+keeper/       Background bot (Node.js)           — round advancement, slashing, 32 tests
 frontend/     Web UI (Next.js + TypeScript)      — circle browser, dashboard, wallet connect
 docs/         Documentation (Astro Starlight)    — protocol overview, API reference, guides
 ```
@@ -81,7 +81,7 @@ docker compose up --build
 
 | Service | URL |
 |---|---|
-| Frontend | http://localhost:3001 |
+| Frontend | http://localhost:3000 |
 | Backend API | http://localhost:3000/healthz |
 | Soroban RPC | http://localhost:8000/rpc |
 

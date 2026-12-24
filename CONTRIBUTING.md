@@ -17,7 +17,7 @@ Thank you for your interest in contributing to RotaFi — trustless rotating sav
 
 ## Prerequisites
 
-- Node.js v22+
+- Node.js v20+
 - Rust 1.79+ with `wasm32v1-none` target: `rustup target add wasm32v1-none`
 - Stellar CLI: `cargo install --locked stellar-cli --features opt`
 - Freighter wallet extension (for frontend testing)
@@ -44,7 +44,7 @@ cd backend
 cp .env.example .env
 npm install
 npm run dev
-# Runs on http://localhost:3001
+# Runs on http://localhost:3000
 ```
 
 **Keeper**
@@ -77,10 +77,10 @@ npm run dev
 ## Project Structure
 
 ```
-contract/     Soroban smart contracts (Rust) — 4 crates
+contract/     Soroban smart contracts (Rust) — 5 crates
 backend/      REST API (Express + TypeScript)
 keeper/       Background executor bot (Node.js + TypeScript)
-frontend/     Web UI (Next.js 14 + TypeScript + Tailwind)
+frontend/     Web UI (Next.js 15 + TypeScript + Tailwind)
 docs/         Documentation site (Astro Starlight)
 .github/      CI workflows and issue/PR templates
 ```
