@@ -54,6 +54,8 @@ export default defineConfig({
             { label: 'Deploying Contracts', link: '/guides/deploying-contracts' },
             { label: 'Creating a Circle', link: '/guides/creating-a-circle' },
             { label: 'Fiat On/Off Ramps (SEP-24)', link: '/guides/sep24-anchor-integration' },
+            { label: 'FAQ', link: '/guides/faq' },
+            { label: 'Troubleshooting', link: '/guides/troubleshooting' },
           ],
         },
       ],
